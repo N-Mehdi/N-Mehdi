@@ -18,7 +18,12 @@ I built a natural-language search engine over all of arXiv: a Spark bulk load an
 
 <br>
 
-**[Data_Battle-Dataverse](https://github.com/N-Mehdi/Data_Battle-Dataverse)** - predicting the end of thunderstorm alerts around airports (Data Battle IA PAU 2026, ranked 4/80)  
+**[data-battle-large-lame-men](https://github.com/N-Mehdi/data-battle-large-lame-men)** - identifying the biological origin of nacre from images (Data Challenge IA Pau 2026, ranked 2/22)  
+Can a microscope image tell which animal a piece of nacre comes from? With only 28 labelled shells, we predicted their taxonomy level by level (class, order, family, genus, species). A frozen DINOv2 model extracts features from 224-pixel patches at three magnifications, and a logistic regression per level makes the decision. Evaluated by shell on held-out photo batches to avoid leakage: balanced accuracy of 0.93 at class level and 0.81 at order level. Conformal prediction stops the answer at the level above when the model is unsure. An iridescence index is measured from macroscopic images (when provided) under changing light corrects microscope errors. Runs in about 1 s per image on a CPU. `PyTorch` `DINOv2` `scikit-learn` `conformal prediction`
+
+<br>
+
+**[Data_Battle-Dataverse](https://github.com/N-Mehdi/Data_Battle-Dataverse)** - predicting the end of thunderstorm alerts around airports (Data Battle IA PAU 2026, ranked 4/76)  
 Lightning alerts halt all outdoor airport activity, and operators lift them manually, often long after the storm has passed. We built a pipeline on 230K lightning strikes from the Météorage network that computes 74 spatio-temporal features at each silent instant (strike counts, distances, amplitudes, 5/10/20 min sliding windows, inter-arrival times) and compared logistic regression, random forest and XGBoost. The decision threshold (θ = 0.91) maximizes the time saved under a missed-lightning constraint: 216 hours of alerts lifted earlier than the standard rule (30 minutes after the last thunder strike), with 2% of strikes missed. Served through a FastAPI backend for batch predictions on CSV and Parquet files. `Python` `pandas` `scikit-learn` `XGBoost` `FastAPI`
 <br>
 ### Software engineering
