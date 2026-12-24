@@ -8,10 +8,10 @@ Data science and data engineering student at ENSAI, Rennes.
 
 ### ML & Deep Learning
 
-**[shop-rec](https://github.com/N-Mehdi/shop-rec)** - E-commerce recommender system on Amazon reviews
+**[shop-rec](https://github.com/N-Mehdi/shop-rec)** - E-commerce recommender system on Amazon reviews  
 I built a two-stage recommender on Amazon Reviews 2023 with a strict temporal split: candidates from a SASRec sequential model, co-occurrence, popularity and MiniLM + CLIP embeddings in Qdrant, reranked with LightGBM LambdaRank. On Video Games (25k products, 95k customers): nDCG@10 from 0.014 to 0.027 and Recall@10 from 0.026 to 0.042 against popularity, +30% nDCG@10 over SASRec alone. Served through a Dockerized FastAPI service with a Streamlit app, under 65 ms p95 for session recommendations, with Prometheus/Grafana drift monitoring. PyTorch SASRec LightGBM CLIP Qdrant FastAPI Docker W&B
 
-**[receipt-vlm](https://github.com/N-Mehdi/receipt-vlm)** - LLM fine-tuning for invoices extraction with VLM
+**[receipt-vlm](https://github.com/N-Mehdi/receipt-vlm)** - LLM fine-tuning for invoices extraction with VLM  
 Small vision-language models read documents well but do not follow a fixed output schema. I fine-tuned Qwen3-VL-2B with QLoRA (4-bit NF4, 0.8% trainable parameters) on a single T4, using CORD and 1,000 synthetic French invoices with consistent labels. Against the base model: field F1 from 0.35 to 0.83 on CORD, exact match from 0.13 to 0.63 on invoices, and 0.54 on unseen layouts. Served through a Dockerized FastAPI service with a [demo on Hugging Face](https://huggingface.co/spaces/N-Mehdi/receipt-vlm). `PyTorch` `Qwen3-VL` `QLoRA` `Hugging Face` `FastAPI` `Docker` `W&B`
 
 <br>
