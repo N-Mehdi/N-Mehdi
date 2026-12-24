@@ -8,7 +8,7 @@ Data science and data engineering student at ENSAI, Rennes.
 
 ### ML & Deep Learning
 
---[shop-rec]((https://github.com/N-Mehdi/shop-rec)) - E-commerce recommender system on Amazon reviews
+**[shop-rec](https://github.com/N-Mehdi/shop-rec)** - E-commerce recommender system on Amazon reviews
 Popularity is a hard baseline to beat when predicting what a customer buys next. I built a two-stage recommender on Amazon Reviews 2023 with a strict temporal split: candidates from a SASRec sequential model, co-occurrence, popularity and MiniLM + CLIP embeddings in Qdrant, reranked with LightGBM LambdaRank. On Video Games (25k products, 95k customers): nDCG@10 from 0.014 to 0.027 and Recall@10 from 0.026 to 0.042 against popularity, +30% nDCG@10 over SASRec alone. Served through a Dockerized FastAPI service with a Streamlit app, under 65 ms p95 for session recommendations, with Prometheus/Grafana drift monitoring. PyTorch SASRec LightGBM CLIP Qdrant FastAPI Docker W&B
 
 **[receipt-vlm](https://github.com/N-Mehdi/receipt-vlm)** - LLM fine-tuning for invoices extraction with VLM
